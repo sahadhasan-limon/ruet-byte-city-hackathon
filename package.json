@@ -1,0 +1,32 @@
+{
+  "name": "night-watch",
+  "version": "1.0.0",
+  "description": "Night Watch real-time fraud rule engine API for RUET BYTE CITY AI Hackathon 2026-27 (Team Aether Quantum)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration"
+  },
+  "dependencies": {
+    "fastify": "^5.3.3",
+    "pg": "^8.16.0",
+    "pino": "^9.7.0",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.18",
+    "@types/pg": "^8.11.14",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

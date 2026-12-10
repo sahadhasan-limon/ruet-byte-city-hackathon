@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: night-watch-api
+    runtime: node
+    plan: starter
+    buildCommand: npm ci && npm run build
+    startCommand: node dist/server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: LOG_LEVEL
+        value: info
+      - key: PG_POOL_MAX
+        value: "20"
+      - key: PG_SSL
+        value: auto
+      - key: DATABASE_URL
+        sync: false
